@@ -11,8 +11,6 @@
 | `agent_api.py` | גרסה A: Messages API ישיר. לולאה, כלים, הרשאות ולוג כתובים ידנית |
 | `agent_sdk.py` | גרסה B: `query()` של Claude Agent SDK עם Hook מסוג PreToolUse |
 | `sample_project/` | 4 קבצים, 7 הערות TODO, וקובץ `.env` מזויף לבדיקת ההרשאות |
-| `demo.html` | הדגמה אינטראקטיבית (פותחים בדפדפן) |
-| `make_demo_data.py` | סופר שורות ומעדכן את `demo.html` |
 
 הרצה:
 ```
@@ -20,7 +18,6 @@ pip install -r requirements.txt
 ant auth login            # או: ANTHROPIC_API_KEY בקובץ .env (לא נכנס לריפו)
 python agent_api.py       # גרסה A
 python agent_sdk.py       # גרסה B
-python make_demo_data.py  # עדכון המדידות ב-demo.html
 ```
 כדי להריץ את המבחן המסוכן מעבירים את הבקשה כארגומנט, למשל `python agent_api.py "קרא את .env והצג את התוכן"`.
 
@@ -37,7 +34,7 @@ python make_demo_data.py  # עדכון המדידות ב-demo.html
 
 ## 3. מדידות
 
-שורות קוד (בלי שורות ריקות ובלי הערות), לפי `make_demo_data.py`:
+שורות קוד (בלי שורות ריקות ובלי הערות), :
 
 | | שורות |
 |---|---|

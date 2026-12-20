@@ -1,1 +1,0 @@
-window.DEMO_DATA = {"api_lines": 132, "sdk_lines": 66, "additions": {"תוספת 1: בדיקת הרשאות": 16, "תוספת 2: טיפול ב-stop_reason": 8, "תוספת 3: שגיאת כלי כ-tool_result עם is_error": 4, "תוספת 4: לוג של כל קריאה לכלי": 2}};

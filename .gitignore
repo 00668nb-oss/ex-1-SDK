@@ -1,4 +1,9 @@
 .env
+!sample_project/.env
 __pycache__/
 venv/
 .venv/
+# קבצי הדגמה (נשארים מקומיים)
+demo.html
+demo_data.js
+make_demo_data.py
